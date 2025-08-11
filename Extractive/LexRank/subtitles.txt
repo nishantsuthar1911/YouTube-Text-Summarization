@@ -1,0 +1,318 @@
+{'text': '[Music]', 'start': 1.87, 'duration': 4.559}
+{'text': 'tonight more than 200 years after a', 'start': 13.769, 'duration': 9.031}
+{'text': 'former colony won the right to determine', 'start': 19.77, 'duration': 5.09}
+{'text': 'its own destiny', 'start': 22.8, 'duration': 6.54}
+{'text': 'the task of perfecting our union moves', 'start': 24.86, 'duration': 15.78}
+{'text': 'forward it moves forward because of you', 'start': 29.34, 'duration': 14.999}
+{'text': 'it moves forward because you reaffirmed', 'start': 40.64, 'duration': 7.18}
+{'text': 'the spirit that has triumphed over war', 'start': 44.339, 'duration': 6.661}
+{'text': 'and depression the spirit that has', 'start': 47.82, 'duration': 5.159}
+{'text': 'lifted this country from the depths of', 'start': 51.0, 'duration': 6.21}
+{'text': 'despair to the great heights of hope the', 'start': 52.979, 'duration': 6.871}
+{'text': 'belief that while each of us will pursue', 'start': 57.21, 'duration': 5.669}
+{'text': 'our own individual dreams we are an', 'start': 59.85, 'duration': 5.4}
+{'text': 'American family and we rise or fall', 'start': 62.879, 'duration': 7.341}
+{'text': 'together as one nation and as one people', 'start': 65.25, 'duration': 4.97}
+{'text': 'tonight in this election you the', 'start': 77.55, 'duration': 8.77}
+{'text': 'American people reminded us that while', 'start': 82.9, 'duration': 5.93}
+{'text': 'our road has been hard', 'start': 86.32, 'duration': 5.91}
+{'text': 'while our journey has been long we have', 'start': 88.83, 'duration': 6.31}
+{'text': 'picked ourselves up we have fought our', 'start': 92.23, 'duration': 7.56}
+{'text': 'way back and we know in our hearts but', 'start': 95.14, 'duration': 6.78}
+{'text': 'for the United States of America the', 'start': 99.79, 'duration': 4.88}
+{'text': 'best is yet to come', 'start': 101.92, 'duration': 2.75}
+{'text': 'I want to thank every American who', 'start': 110.53, 'duration': 8.03}
+{'text': 'participated in this election', 'start': 115.27, 'duration': 3.29}
+{'text': 'whether you voted for the very first', 'start': 122.16, 'duration': 8.5}
+{'text': 'time or weighted it in wine for a very', 'start': 125.08, 'duration': 13.91}
+{'text': 'long time by the way we have to fix that', 'start': 130.66, 'duration': 8.33}
+{'text': 'whether you pounded the pavement or', 'start': 143.819, 'duration': 5.48}
+{'text': 'picked up the phone', 'start': 146.31, 'duration': 2.989}
+{'text': 'whether you have an Obama sign or a', 'start': 152.94, 'duration': 5.47}
+{'text': 'Romney sign you made your voice heard', 'start': 155.68, 'duration': 9.33}
+{'text': 'and you made a difference I just spoke', 'start': 158.41, 'duration': 9.0}
+{'text': 'with Governor Romney and I congratulated', 'start': 165.01, 'duration': 4.38}
+{'text': 'him and Paul Ryan on a hard-fought', 'start': 167.41, 'duration': 4.28}
+{'text': 'campaign', 'start': 169.39, 'duration': 2.3}
+{'text': "we may have battled fiercely but it's", 'start': 176.97, 'duration': 5.46}
+{'text': 'only because we love this country deeply', 'start': 180.13, 'duration': 6.44}
+{'text': 'and we care so strongly about its future', 'start': 182.43, 'duration': 7.87}
+{'text': 'from George to Lenoir to their son mitt', 'start': 186.57, 'duration': 6.79}
+{'text': 'the Romney family has chosen to give', 'start': 190.3, 'duration': 5.19}
+{'text': 'back to America through public service', 'start': 193.36, 'duration': 5.31}
+{'text': 'and that is his legacy that we honor and', 'start': 195.49, 'duration': 5.99}
+{'text': 'applaud tonight', 'start': 198.67, 'duration': 2.81}
+{'text': 'in the weeks ahead I also look forward', 'start': 207.56, 'duration': 4.69}
+{'text': 'to sitting down with Governor Romney to', 'start': 210.36, 'duration': 3.9}
+{'text': 'talk about where we can work together to', 'start': 212.25, 'duration': 4.73}
+{'text': 'move this country forward', 'start': 214.26, 'duration': 2.72}
+{'text': 'I want to thank my friend and partner of', 'start': 220.59, 'duration': 6.69}
+{'text': "the last four years America's happy", 'start': 224.34, 'duration': 6.3}
+{'text': 'warrior the best vice president anybody', 'start': 227.28, 'duration': 7.76}
+{'text': 'can ever hope for Joe Biden', 'start': 230.64, 'duration': 4.4}
+{'text': "and I wouldn't be the man I am today", 'start': 246.17, 'duration': 6.31}
+{'text': 'without the woman who agreed to marry me', 'start': 249.89, 'duration': 5.28}
+{'text': '20 years ago', 'start': 252.48, 'duration': 2.69}
+{'text': 'let me say this publicly Michelle I have', 'start': 261.2, 'duration': 7.18}
+{'text': 'never loved you more I have never been', 'start': 265.05, 'duration': 6.03}
+{'text': 'prouder to watch the rest of America', 'start': 268.38, 'duration': 4.98}
+{'text': 'fall in love with you too as our', 'start': 271.08, 'duration': 5.21}
+{'text': "nation's first light", 'start': 273.36, 'duration': 2.93}
+{'text': 'sasha and malia before our very eyes', 'start': 283.78, 'duration': 8.26}
+{'text': "you're growing up to become too strong", 'start': 289.72, 'duration': 5.56}
+{'text': 'smart beautiful young women just like', 'start': 292.04, 'duration': 10.91}
+{'text': "your mom and I'm so proud of you guys", 'start': 295.28, 'duration': 9.96}
+{'text': 'but I will say that for now', 'start': 302.95, 'duration': 10.35}
+{'text': 'one dogs probably enough - the best', 'start': 305.24, 'duration': 11.49}
+{'text': 'campaign team and volunteers in the', 'start': 313.3, 'duration': 6.81}
+{'text': 'history of politics', 'start': 316.73, 'duration': 3.38}
+{'text': 'the best', 'start': 326.54, 'duration': 2.69}
+{'text': 'the best ever', 'start': 330.46, 'duration': 3.08}
+{'text': 'some of you were new this time around', 'start': 340.34, 'duration': 4.84}
+{'text': 'and some of you have been at my side', 'start': 343.32, 'duration': 7.29}
+{'text': 'since the very beginning but all of your', 'start': 345.18, 'duration': 9.57}
+{'text': 'family no matter what you do or where', 'start': 350.61, 'duration': 6.75}
+{'text': 'you go from here you will carry the', 'start': 354.75, 'duration': 6.71}
+{'text': 'memory of the history we made together', 'start': 357.36, 'duration': 6.3}
+{'text': 'and you will have the lifelong', 'start': 361.46, 'duration': 4.56}
+{'text': 'appreciation of a grateful president', 'start': 363.66, 'duration': 7.26}
+{'text': 'thank you for believing all the way to', 'start': 366.02, 'duration': 11.83}
+{'text': 'every hill to every valley you lifted me', 'start': 370.92, 'duration': 10.98}
+{'text': 'up the whole way and I will always be', 'start': 377.85, 'duration': 6.9}
+{'text': "grateful for everything that you've done", 'start': 381.9, 'duration': 5.88}
+{'text': 'and all the incredible work that you put', 'start': 384.75, 'duration': 5.15}
+{'text': 'in', 'start': 387.78, 'duration': 2.12}
+{'text': 'I know that political campaigns can', 'start': 390.26, 'duration': 13.08}
+{'text': 'sometimes seem small even silly and that', 'start': 397.76, 'duration': 8.13}
+{'text': 'provides plenty of fodder for the cynics', 'start': 403.34, 'duration': 5.52}
+{'text': 'who tell us that politics nothing more', 'start': 405.89, 'duration': 5.94}
+{'text': 'than a contest of eagles or the domain', 'start': 408.86, 'duration': 7.2}
+{'text': 'of special interests but if you ever get', 'start': 411.83, 'duration': 7.41}
+{'text': 'the chance to talk to folks who turned', 'start': 416.06, 'duration': 6.57}
+{'text': 'out at our rally is crowded along a rope', 'start': 419.24, 'duration': 7.38}
+{'text': 'line in a high school gym or or saw', 'start': 422.63, 'duration': 6.21}
+{'text': 'folks working late at a campaign office', 'start': 426.62, 'duration': 5.9}
+{'text': 'in some tiny County far away from home', 'start': 428.84, 'duration': 8.64}
+{'text': "you'll discover something else you'll", 'start': 432.52, 'duration': 7.48}
+{'text': 'hear the determination in the voice of a', 'start': 437.48, 'duration': 4.62}
+{'text': "young field organizer who's working his", 'start': 440.0, 'duration': 3.72}
+{'text': 'way through college and wants to make', 'start': 442.1, 'duration': 3.39}
+{'text': 'sure every child has that same', 'start': 443.72, 'duration': 4.1}
+{'text': 'opportunity', 'start': 445.49, 'duration': 2.33}
+{'text': "you'll hear the pride and the voice of a", 'start': 451.729, 'duration': 4.21}
+{'text': "volunteer who's going door-to-door", 'start': 454.77, 'duration': 3.479}
+{'text': 'because her brother was finally hired', 'start': 455.939, 'duration': 4.711}
+{'text': 'when the local auto plant added another', 'start': 458.249, 'duration': 4.76}
+{'text': 'shift', 'start': 460.65, 'duration': 2.359}
+{'text': "you'll hear the deep patriotism and the", 'start': 465.469, 'duration': 7.181}
+{'text': "voice of a military spouse who's working", 'start': 470.34, 'duration': 3.96}
+{'text': 'the phones late at night to make sure', 'start': 472.65, 'duration': 3.53}
+{'text': 'that no one who fights for this country', 'start': 474.3, 'duration': 5.639}
+{'text': 'ever has to fight for a job or roof over', 'start': 476.18, 'duration': 7.229}
+{'text': 'the head when they come home', 'start': 479.939, 'duration': 3.47}
+{'text': "that's why we do this that's what", 'start': 489.419, 'duration': 7.71}
+{'text': 'politics can be', 'start': 494.11, 'duration': 3.019}
+{'text': "that's why elections matter it's not", 'start': 497.189, 'duration': 10.26}
+{'text': "small it's begging it's important", 'start': 501.699, 'duration': 9.45}
+{'text': 'democracy in a nation of 300 million can', 'start': 507.449, 'duration': 8.861}
+{'text': 'be noisy and messy and complicated we', 'start': 511.149, 'duration': 7.981}
+{'text': 'have our own opinions each of us has', 'start': 516.31, 'duration': 6.87}
+{'text': 'deeply held beliefs and when we go', 'start': 519.13, 'duration': 6.75}
+{'text': 'through tough times when we make big', 'start': 523.18, 'duration': 6.509}
+{'text': 'decisions as a country it necessarily', 'start': 525.88, 'duration': 9.209}
+{'text': 'stirs passions stirs up controversy that', 'start': 529.689, 'duration': 7.981}
+{'text': "won't change after tonight and it", 'start': 535.089, 'duration': 7.291}
+{'text': "shouldn't these arguments we have are a", 'start': 537.67, 'duration': 8.58}
+{'text': 'mark of our Liberty and we can never', 'start': 542.38, 'duration': 6.899}
+{'text': 'forget that as we speak people and', 'start': 546.25, 'duration': 5.279}
+{'text': 'distant nations are risking their lives', 'start': 549.279, 'duration': 5.011}
+{'text': 'right now just for a chance to argue', 'start': 551.529, 'duration': 5.761}
+{'text': 'about the issues that matter the chance', 'start': 554.29, 'duration': 7.399}
+{'text': 'to cast their ballots like we did today', 'start': 557.29, 'duration': 4.399}
+{'text': 'but despite all our differences most of', 'start': 567.8, 'duration': 8.38}
+{'text': "us share certain hopes for America's", 'start': 572.88, 'duration': 7.08}
+{'text': 'future we want our kids to grow up in a', 'start': 576.18, 'duration': 5.91}
+{'text': 'country where they have access to the', 'start': 579.96, 'duration': 5.78}
+{'text': 'best schools and the best teachers a', 'start': 582.09, 'duration': 3.65}
+{'text': 'country that lives up to its legacy as', 'start': 585.95, 'duration': 4.87}
+{'text': 'the global leader in technology and', 'start': 589.02, 'duration': 4.05}
+{'text': 'discovery and innovation with all the', 'start': 590.82, 'duration': 6.26}
+{'text': 'good jobs and new businesses that follow', 'start': 593.07, 'duration': 4.01}
+{'text': 'we want our children to live in America', 'start': 597.14, 'duration': 5.35}
+{'text': "that isn't burdened by debt that isn't", 'start': 599.52, 'duration': 6.21}
+{'text': "weakened by inequality that isn't", 'start': 602.49, 'duration': 5.52}
+{'text': 'threatened by the destructive power of a', 'start': 605.73, 'duration': 4.85}
+{'text': 'warming planet', 'start': 608.01, 'duration': 2.57}
+{'text': "we want to pass on a country that's safe", 'start': 616.55, 'duration': 5.92}
+{'text': 'and respected and admired around the', 'start': 619.23, 'duration': 7.08}
+{'text': 'world a nation that is defended by the', 'start': 622.47, 'duration': 6.72}
+{'text': 'strongest military on earth and the best', 'start': 626.31, 'duration': 7.94}
+{'text': 'troops this this world has ever known', 'start': 629.19, 'duration': 5.06}
+{'text': 'but also a country that moves with', 'start': 637.47, 'duration': 5.68}
+{'text': 'confidence beyond this time of war to', 'start': 640.48, 'duration': 5.49}
+{'text': 'shape a peace that is built on the', 'start': 643.15, 'duration': 4.62}
+{'text': 'promise of freedom and dignity for every', 'start': 645.97, 'duration': 6.51}
+{'text': 'human being we believe in a generous', 'start': 647.77, 'duration': 9.51}
+{'text': 'America in a compassionate America in a', 'start': 652.48, 'duration': 8.31}
+{'text': 'tolerant America open to the dreams of', 'start': 657.28, 'duration': 5.43}
+{'text': 'an immigrants daughter who studies in', 'start': 660.79, 'duration': 5.9}
+{'text': 'our schools and pledges to our flag', 'start': 662.71, 'duration': 3.98}
+{'text': 'to the young boy on the south side of', 'start': 670.86, 'duration': 5.1}
+{'text': 'Chicago sees a life beyond the nearest', 'start': 673.59, 'duration': 5.0}
+{'text': 'street corner', 'start': 675.96, 'duration': 2.63}
+{'text': '- the furniture workers child in north', 'start': 681.529, 'duration': 4.631}
+{'text': 'carolina who wants to become a doctor or', 'start': 684.119, 'duration': 4.83}
+{'text': 'a scientist an engineer or an', 'start': 686.16, 'duration': 6.239}
+{'text': 'entrepreneur or a diplomat or even a', 'start': 688.949, 'duration': 6.151}
+{'text': "president that's less you that's the", 'start': 692.399, 'duration': 6.391}
+{'text': "future we are for that's the vision we", 'start': 695.1, 'duration': 10.789}
+{'text': "share that's where we need to go forward", 'start': 698.79, 'duration': 7.099}
+{'text': "that's where we need to go", 'start': 705.92, 'duration': 4.139}
+{'text': 'now we will disagree sometimes fiercely', 'start': 711.97, 'duration': 8.05}
+{'text': 'about how to get there as it has for', 'start': 715.7, 'duration': 6.78}
+{'text': 'more than two centuries progress will', 'start': 720.02, 'duration': 5.07}
+{'text': "come in fits and starts it's not always", 'start': 722.48, 'duration': 4.92}
+{'text': "a straight line it's not always a smooth", 'start': 725.09, 'duration': 6.54}
+{'text': 'path by itself the recognition that we', 'start': 727.4, 'duration': 6.36}
+{'text': "have common hopes and dreams won't end", 'start': 731.63, 'duration': 4.53}
+{'text': 'all the gridlock or solve all our', 'start': 733.76, 'duration': 5.16}
+{'text': 'problems or substitute for the', 'start': 736.16, 'duration': 5.25}
+{'text': 'painstaking work of building consensus', 'start': 738.92, 'duration': 4.88}
+{'text': 'and making the difficult compromises', 'start': 741.41, 'duration': 5.84}
+{'text': 'needed to move this country forward', 'start': 743.8, 'duration': 7.42}
+{'text': 'but that common bond is where we must', 'start': 747.25, 'duration': 9.4}
+{'text': 'begin our economy is recovering a decade', 'start': 751.22, 'duration': 9.45}
+{'text': 'of war is ending a long campaign is now', 'start': 756.65, 'duration': 6.53}
+{'text': 'over', 'start': 760.67, 'duration': 2.51}
+{'text': 'and whether I earned your vote or not I', 'start': 768.66, 'duration': 5.67}
+{'text': 'have listened to you', 'start': 772.19, 'duration': 6.13}
+{'text': "I have learned from you and you've made", 'start': 774.33, 'duration': 7.47}
+{'text': 'me a better president and with your', 'start': 778.32, 'duration': 7.95}
+{'text': 'stories and your struggles I return to', 'start': 781.8, 'duration': 6.81}
+{'text': 'the White House more determined and more', 'start': 786.27, 'duration': 4.5}
+{'text': 'inspired than ever about the work there', 'start': 788.61, 'duration': 4.41}
+{'text': 'is to do and the future of the blazing', 'start': 790.77, 'duration': 4.4}
+{'text': 'home', 'start': 793.02, 'duration': 2.15}
+{'text': 'tonight you voted for action not', 'start': 802.95, 'duration': 8.89}
+{'text': 'politics as usual you elected us to', 'start': 807.1, 'duration': 9.39}
+{'text': 'focus on your jobs not ours and in the', 'start': 811.84, 'duration': 7.38}
+{'text': 'coming weeks and months I am looking', 'start': 816.49, 'duration': 4.62}
+{'text': 'forward to reaching out and working with', 'start': 819.22, 'duration': 4.71}
+{'text': 'leaders of both parties to meet the', 'start': 821.11, 'duration': 5.6}
+{'text': 'challenges we can only solve together', 'start': 823.93, 'duration': 5.67}
+{'text': 'reducing our deficit reforming our tax', 'start': 826.71, 'duration': 5.56}
+{'text': 'code fixing our immigration system', 'start': 829.6, 'duration': 6.0}
+{'text': "freeing ourselves from foreign oil we've", 'start': 832.27, 'duration': 12.21}
+{'text': "got more work to do but that doesn't", 'start': 835.6, 'duration': 12.8}
+{'text': 'mean your work is done', 'start': 844.48, 'duration': 7.29}
+{'text': 'the role of citizen in our democracy', 'start': 848.4, 'duration': 8.41}
+{'text': 'does not end with your vote America has', 'start': 851.77, 'duration': 6.84}
+{'text': 'never been about what can be done for us', 'start': 856.81, 'duration': 3.75}
+{'text': "it's about what can be done by us", 'start': 858.61, 'duration': 5.19}
+{'text': 'together too the hard and frustrating', 'start': 860.56, 'duration': 7.04}
+{'text': 'but necessary work of self-government', 'start': 863.8, 'duration': 8.09}
+{'text': "that's the principle we", 'start': 867.6, 'duration': 4.29}
+{'text': 'this country has more wealth than any', 'start': 874.8, 'duration': 6.269}
+{'text': "nation but that's not what makes us rich", 'start': 877.449, 'duration': 6.06}
+{'text': 'we have the most powerful military in', 'start': 881.069, 'duration': 4.12}
+{'text': "history but that's not what makes us", 'start': 883.509, 'duration': 6.841}
+{'text': 'strong our University our culture are', 'start': 885.189, 'duration': 7.65}
+{'text': "all the envy of the world but that's not", 'start': 890.35, 'duration': 4.229}
+{'text': 'what keeps the world coming to our', 'start': 892.839, 'duration': 5.131}
+{'text': 'shores what makes America exceptional', 'start': 894.579, 'duration': 5.851}
+{'text': 'are the bonds that hold together the', 'start': 897.97, 'duration': 4.76}
+{'text': 'most diverse nation on earth', 'start': 900.43, 'duration': 5.19}
+{'text': 'the belief that our destiny is shared', 'start': 902.73, 'duration': 6.219}
+{'text': 'that this country only works when we', 'start': 905.62, 'duration': 5.399}
+{'text': 'accept certain obligations to one', 'start': 908.949, 'duration': 4.68}
+{'text': 'another and the future generations to', 'start': 911.019, 'duration': 4.591}
+{'text': 'the the freedom which so many Americans', 'start': 913.629, 'duration': 5.991}
+{'text': 'have fought for and died for comes with', 'start': 915.61, 'duration': 6.389}
+{'text': 'responsibilities as well as rights and', 'start': 919.62, 'duration': 3.77}
+{'text': 'among those are', 'start': 921.999, 'duration': 4.921}
+{'text': 'and charity and duty and patriotism', 'start': 923.39, 'duration': 8.569}
+{'text': "that's what makes America great", 'start': 926.92, 'duration': 5.039}
+{'text': "I am hopeful tonight because I've seen", 'start': 939.46, 'duration': 11.4}
+{'text': "this spirit at work in America I've seen", 'start': 946.69, 'duration': 6.48}
+{'text': 'it in the family business whose owners', 'start': 950.86, 'duration': 4.62}
+{'text': 'would rather cut their own pay than lay', 'start': 953.17, 'duration': 4.919}
+{'text': 'out their neighbors and in the workers', 'start': 955.48, 'duration': 4.08}
+{'text': 'who would rather cut back their hours', 'start': 958.089, 'duration': 5.641}
+{'text': "than see a friend lose a job I've seen", 'start': 959.56, 'duration': 7.11}
+{'text': 'it in the soldiers who reenlists after', 'start': 963.73, 'duration': 6.299}
+{'text': 'losing a limb and in those seals who', 'start': 966.67, 'duration': 5.37}
+{'text': 'charged up the stairs into darkness in', 'start': 970.029, 'duration': 3.781}
+{'text': 'danger because they knew there was a', 'start': 972.04, 'duration': 5.33}
+{'text': 'buddy behind them watching their back', 'start': 973.81, 'duration': 3.56}
+{'text': "I've seen it on the shores of New Jersey", 'start': 982.61, 'duration': 5.289}
+{'text': 'in New York where leaders from every', 'start': 985.47, 'duration': 4.919}
+{'text': 'party and level of government have swept', 'start': 987.899, 'duration': 4.651}
+{'text': 'aside their differences to help a', 'start': 990.389, 'duration': 4.56}
+{'text': 'community rebuild from the wreckage of a', 'start': 992.55, 'duration': 5.149}
+{'text': 'terrible storm', 'start': 994.949, 'duration': 2.75}
+{'text': 'and I saw just the other day in Mentor', 'start': 1003.72, 'duration': 7.81}
+{'text': 'Ohio where a father told the story of', 'start': 1008.2, 'duration': 6.93}
+{'text': 'his eight-year-old daughter whose long', 'start': 1011.53, 'duration': 6.63}
+{'text': 'battle with leukemia nearly cost their', 'start': 1015.13, 'duration': 6.3}
+{'text': 'family everything and it not been for', 'start': 1018.16, 'duration': 5.37}
+{'text': 'health care reform passing just a few', 'start': 1021.43, 'duration': 4.2}
+{'text': 'months before the insurance company was', 'start': 1023.53, 'duration': 5.54}
+{'text': 'about to stop paying for her', 'start': 1025.63, 'duration': 3.44}
+{'text': 'I had an opportunity to not just talk to', 'start': 1034.9, 'duration': 8.309}
+{'text': 'the father but meet this incredible', 'start': 1038.8, 'duration': 8.009}
+{'text': 'daughter of his and when he spoke to the', 'start': 1043.209, 'duration': 6.831}
+{'text': "crowd listening to that father's story", 'start': 1046.809, 'duration': 6.841}
+{'text': 'every parent in that room had tears in', 'start': 1050.04, 'duration': 7.21}
+{'text': 'their eyes because we knew that little', 'start': 1053.65, 'duration': 8.4}
+{'text': 'girl could be our own and I know that', 'start': 1057.25, 'duration': 7.559}
+{'text': 'every American wants her future to be', 'start': 1062.05, 'duration': 9.0}
+{'text': "just as bright that's who we are that's", 'start': 1064.809, 'duration': 8.851}
+{'text': "the country I'm so proud to lead as your", 'start': 1071.05, 'duration': 5.21}
+{'text': 'president', 'start': 1073.66, 'duration': 2.6}
+{'text': 'and tonight despite all the hardship', 'start': 1081.72, 'duration': 7.23}
+{'text': "we've been through despite all the", 'start': 1086.039, 'duration': 6.6}
+{'text': "frustrations of Washington I've never", 'start': 1088.95, 'duration': 6.589}
+{'text': 'been more hopeful about our future I', 'start': 1092.639, 'duration': 5.76}
+{'text': 'have never been that more hopeful about', 'start': 1095.539, 'duration': 6.911}
+{'text': 'America and I ask you to sustain that', 'start': 1098.399, 'duration': 8.191}
+{'text': "hope I'm not talking about blind", 'start': 1102.45, 'duration': 7.439}
+{'text': 'optimism the kind of hope that just', 'start': 1106.59, 'duration': 5.37}
+{'text': 'ignores the enormity of the tasks ahead', 'start': 1109.889, 'duration': 5.99}
+{'text': 'or the roadblocks that stand in our path', 'start': 1111.96, 'duration': 6.27}
+{'text': "I'm not talking about the wishful", 'start': 1115.879, 'duration': 4.571}
+{'text': 'idealism that allows us to just sit on', 'start': 1118.23, 'duration': 6.23}
+{'text': 'the sidelines or shirk from a fight I', 'start': 1120.45, 'duration': 6.99}
+{'text': 'have always believed that hope is that', 'start': 1124.46, 'duration': 5.439}
+{'text': 'stubborn thing inside us that insists', 'start': 1127.44, 'duration': 4.29}
+{'text': 'despite all the evidence to the contrary', 'start': 1129.899, 'duration': 4.86}
+{'text': 'that something better awaits us so long', 'start': 1131.73, 'duration': 4.77}
+{'text': 'as we have the courage to keep reaching', 'start': 1134.759, 'duration': 6.561}
+{'text': 'to keep working to keep fighting', 'start': 1136.5, 'duration': 4.82}
+{'text': 'America I believe we can build on the', 'start': 1144.84, 'duration': 5.28}
+{'text': "progress we've made and continue to", 'start': 1147.69, 'duration': 5.04}
+{'text': 'fight for new jobs and new opportunity', 'start': 1150.12, 'duration': 6.409}
+{'text': 'and new security for the middle class I', 'start': 1152.73, 'duration': 6.449}
+{'text': 'believe we can keep the promise of our', 'start': 1156.529, 'duration': 5.561}
+{'text': "founding the idea that if you're willing", 'start': 1159.179, 'duration': 5.34}
+{'text': "to work hard it doesn't matter who you", 'start': 1162.09, 'duration': 5.159}
+{'text': 'are or where you come from or what you', 'start': 1164.519, 'duration': 5.61}
+{'text': "look like or where you love it doesn't", 'start': 1167.249, 'duration': 4.831}
+{'text': "matter whether you're black or white or", 'start': 1170.129, 'duration': 5.191}
+{'text': 'Hispanic or Asian or Native American or', 'start': 1172.08, 'duration': 7.26}
+{'text': 'young or old or rich or poor abled', 'start': 1175.32, 'duration': 7.079}
+{'text': 'disabled gay or straight you can make it', 'start': 1179.34, 'duration': 4.68}
+{'text': 'here in America', 'start': 1182.399, 'duration': 4.28}
+{'text': 'the time', 'start': 1184.02, 'duration': 2.659}
+{'text': 'I believe we can seize this future', 'start': 1191.39, 'duration': 5.61}
+{'text': 'together because we are not as divided', 'start': 1193.76, 'duration': 6.21}
+{'text': "as our politics suggests we're not as", 'start': 1197.0, 'duration': 6.03}
+{'text': 'cynical as the pundits believe we are', 'start': 1199.97, 'duration': 5.64}
+{'text': 'greater than the sum of our individual', 'start': 1203.03, 'duration': 5.82}
+{'text': 'ambitions and we remain more than a', 'start': 1205.61, 'duration': 5.31}
+{'text': 'collection of red states and blue states', 'start': 1208.85, 'duration': 5.49}
+{'text': 'we are and forever will be the United', 'start': 1210.92, 'duration': 6.53}
+{'text': 'States of America', 'start': 1214.34, 'duration': 3.11}
+{'text': 'and remind the world just why it is that', 'start': 1221.76, 'duration': 6.54}
+{'text': 'we live in the greatest nation on earth', 'start': 1225.36, 'duration': 6.26}
+{'text': 'Thank You America', 'start': 1228.3, 'duration': 3.32}
+{'text': 'you', 'start': 1237.059, 'duration': 2.061}
